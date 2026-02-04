@@ -74,7 +74,7 @@ const galleryImages = [
   },
   {
     id: 10,
-    src: "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=600&h=400&fit=crop",
+    src: "https://i.pinimg.com/736x/7b/99/72/7b9972e6cb246564e806c05a8d1bfb53.jpg",
     alt: "School event",
     category: "Events",
     title: "Cultural Festival",
